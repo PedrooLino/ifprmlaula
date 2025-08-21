@@ -1,0 +1,9 @@
+extite uma falha na acuracia quando as classes tem muita diferença de instancia, assim inviesando o classificador.
+
+f1 = (2*Precision*Recall)/(precision + recall)
+
+recall = vp/(vp + fn)
+
+precision = vp/(vp + fp)
+
+acuracia = (vp + vn)/(vp + vn + fp + fn)
